@@ -1,0 +1,16 @@
+{
+    "application": "CloudDeploy",
+    "description": "AWS DevOps CI/CD Pipeline Demonstration",
+    "version": "v1.0.0",
+    "environment": "Production",
+    "status": "Running",
+    "branch": "main",
+    "commit": "Initial Commit",
+    "build_number": "1",
+    "docker_image": "clouddeploy:latest",
+    "deployment_time": "Not Deployed Yet",
+    "server": "AWS EC2 Ubuntu",
+    "region": "ap-south-1",
+    "maintainer": "Suyash Singh",
+    "repository": "https://github.com/Suyashrsingh/devops-cicd-projects.git"
+}
