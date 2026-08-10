@@ -342,13 +342,6 @@ Through this project you will learn:
 * SSH Automation
 * Deployment Automation
 * Production Deployment Practices
-
----
-
-# 📄 License
-
-This project is licensed under the MIT License.
-
 ---
 
 # 👤 Author
@@ -359,7 +352,7 @@ DevOps Engineer | Cloud Enthusiast | AWS | Docker | Linux | CI/CD
 
 GitHub: https://github.com/Suyashrsingh
 
-LinkedIn: 
+LinkedIn: https://www.linkedin.com/in/suyash-rishi-singh-6bb18b289/
 
 ---
 
