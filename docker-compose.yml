@@ -1,5 +1,23 @@
-version: '3.9'
-services:
-   clouddeploy:
-        container_name: "clouddeploy"
+version: "3.9"
 
+services:
+
+  clouddeploy:
+
+    container_name: clouddeploy
+
+    build:
+      context: ./app
+
+    image: clouddeploy:latest
+
+    ports:
+      - "5000:5000"
+
+    restart: unless-stopped
+
+    environment:
+      - FLASK_ENV=production
+
+    volumes:
+      - ./app/deployment.json:/app/deployment.json
